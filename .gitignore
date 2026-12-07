@@ -1,0 +1,23 @@
+# Python bytecode, caches, and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local environment settings and control_server.py --token-file
+.env
+.env.*
+!.env.example
+launcher.token
+
+# Logs and local backups
+*.log
+*.bak
+*.bak_*
+
+# Operating system files
+.DS_Store
+Thumbs.db
